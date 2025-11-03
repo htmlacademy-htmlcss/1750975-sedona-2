@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <title>Город Седона в Аризоне</title>
+    <link rel="icon" href="images/favicon.png" sizes="32x32" type="image/png">
+    <link rel="stylesheet" href="styles/styles.css">
+  </head>
+  <body>
+    <div class="page-container">
+      <!-- Шапка -->
+      <header class="page-header" data-test="header">
+        <a class="nav-logo" href="index.html" aria-current="page">
+          <img class="logo-image" src="images/logo-sedona.svg" width="140" height="70" alt="Логотип города Седоны">
+        </a>
+        <nav class="nav">
+          <ul class="nav-list list-reset">
+            <li class="nav-item">
+              <a class="nav-link-current nav-link" href="index.html" aria-current="page">Главная</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">О Седоне</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="catalog.html">Гостиницы</a>
+            </li>
+          </ul>
+          <ul class="nav-user nav-list list-reset">
+            <li class="nav-item">
+              <a class="search-link nav-link" href="#">
+                <span class="visually-hidden">Поиск</span>
+              </a>
+            </li>
+            <li class="nav-user-item nav-item">
+              <a class="heart-link nav-link" href="#">
+                <span class="visually-hidden">В избранное добавлено</span>
+                <span class="counter">12</span>
+                <span class="visually-hidden">отелей</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <a class="button" href="#">Хочу сюда!</a>
+      </header>
+      <!-- Основной контент -->
+      <main class="main-index" data-test="main">
+        <section class="welcome-section box-text-on-bg" data-test="hero">
+          <h1 class="visually-hidden">Седона - городок в Аризоне</h1>
+          <img class="welcome-image" src="images/hero-welcome.svg" width="458" height="352" alt="Welcome to the gorgeous Sedona 'Because the Grand Canyon sucks!'" lang="en">
+        </section>
+        <!-- Преимущества -->
+        <section class="advantages" data-test="advantages">
+          <header class="advantages-header">
+            <h2 class="visually-hidden">Преимущества городка Седоны</h2>
+            <p class="section-title">Седона — небольшой городок в Аризоне, заслуживающий большего!</p>
+            <p class="section-description">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
+          </header>
+          <ul class="advantages-list list-reset">
+            <!-- Для боксов с изображением добавляем класс box-with-image
+              и обертку для текста с классом box-wrap -->
+            <li class="box-text-on-bg box-with-image box">
+              <div class="box-wrap">
+                <h3 class="box-decor-title box-title">Настоящий городок</h3>
+                <p class="box-description">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
+              </div>
+              <picture class="box-image">
+                <source srcset="images/advantages/advantage-1@1x.avif 1x, images/advantages/advantage-1@2x.avif 2x" width="800" height="385" type="image/avif">
+                <source srcset="images/advantages/advantage-1@1x.webp 1x, images/advantages/advantage-1@2x.webp 2x" width="800" height="385" type="image/webp">
+                <source srcset="images/advantages/advantage-1@1x.jpg 1x, images/advantages/advantage-1@2x.jpg 2x" width="800" height="385" type="image/jpeg">
+                <img src="images/advantages/advantage-1@1x.jpg" width="800" height="385" alt="Двухэтажные деревянные домики с каменной отделкой на фоне гор">
+              </picture>
+            </li>
+            <li class="box">
+                <h3 class="box-decor-title box-title">Небольшая площадь</h3>
+                <p class="box-description">Все достопримечательности находятся очень близко</p>
+            </li>
+            <li class="box">
+                <h3 class="box-decor-title box-title">Красивая дорога</h3>
+                <p class="box-description">Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
+            </li>
+            <li class="box">
+                <h3 class="box-decor-title box-title">Мало туристов</h3>
+                <p class="box-description">Большинство едет в Гранд Каньон и толпится там</p>
+            </li>
+            <li class="box-text-on-bg box-with-image box">
+              <div class="box-wrap">
+                <h3 class="box-decor-title box-title">Там есть мост&nbsp;дьявола</h3>
+                <p class="box-description">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
+              </div>
+              <picture class="box-image-left box-image">
+                <source srcset="images/advantages/advantage-2@1x.avif 1x, images/advantages/advantage-2@2x.avif 2x" width="800" height="385" type="image/avif">
+                <source srcset="images/advantages/advantage-2@1x.webp 1x, images/advantages/advantage-2@2x.webp 2x" width="800" height="385" type="image/webp">
+                <source srcset="images/advantages/advantage-2@1x.jpg 1x, images/advantages/advantage-2@2x.jpg 2x" width="800" height="385" type="image/jpeg">
+                <img src="images/advantages/advantage-2@1x.jpg" width="800" height="385" alt="Каменный мост в виде песчаниковой арки в Седоне на фоне скалистых гор">
+              </picture>
+            </li>
+          </ul>
+        </section>
+        <!-- Инфраструктура -->
+        <section class="infrastructure" data-test="service">
+          <header class="infrastructure-header">
+            <h2 class="visually-hidden">Инфраструктура</h2>
+            <p class="section-title">Приезжайте в Седону отдохнуть в комфорте и уюте!</p>
+            <p class="section-description">Опытный персонал и качественное обслуживание!</p>
+          </header>
+          <ul class="infrastructure-list list-reset">
+            <li class="home-box box">
+                <h3 class="box-title">Жильё</h3>
+                <p class="box-description">Рекомендуем пожить в&nbsp;настоящем мотеле, всё&nbsp;как&nbsp;в кино!</p>
+            </li>
+            <li class="burger-box box">
+                <h3 class="box-title">Еда</h3>
+                <p class="box-description">Всегда заказывайте топовый&nbsp;фирменный бургер, вы не разочаруетесь!</p>
+            </li>
+            <li class="gift-box box">
+                <h3 class="box-title">Сувениры</h3>
+                <p class="box-description">Не только китайского, но&nbsp;и&nbsp;настоящего местного производства!</p>
+            </li>
+          </ul>
+        </section>
+        <!-- Поиск гостиниц -->
+        <section class="search" data-test="search">
+          <h2 class="search-title section-title">Заинтересовались?</h2>
+          <p class="search-description section-description">Укажите предполагаемые даты поездки,<br> и мы покажем вам лучшие предложения гостиниц в Седоне</p>
+          <button class="button-modal-open button-big button" type="button">Поиск гостиницы в Седоне</button>
+        </section>
+        <!-- Форма подписки на рассылку -->
+        <section class="newsletter-main-index newsletter box-text-on-bg" data-test="subscribe">
+          <h2 class="section-title">Подпишитесь на рассылку</h2>
+          <p class="section-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
+          <form class="newsletter-form" action="https://echo.htmlacademy.ru" method="post">
+            <label class="visually-hidden" for="newsletter-email">Укажите ваш email</label>
+            <input class="newsletter-email field-input" id="newsletter-email" type="email" name="newsletter-email" placeholder="Ваш e-mail" required>
+            <button class="newsletter-button button-secondary button-big button" type="submit">Подписаться</button>
+          </form>
+        </section>
+      </main>
+      <!-- Футер -->
+      <footer class="page-footer" data-test="footer">
+        <ul class="footer-social-list list-reset">
+          <li class="footer-social-item">
+            <a class="vkontakte footer-social-link" href="https://vk.com/htmlacademy" target="_blank" rel="noreferrer noopener">
+              <span class="visually-hidden">Перейти в социальную сеть Vkontakte</span>
+            </a>
+          </li>
+          <li class="footer-social-item">
+            <a class="telegram footer-social-link" href="https://t.me/htmlacademy" target="_blank" rel="noreferrer noopener">
+              <span class="visually-hidden">Перейти в социальную сеть Telegram</span>
+            </a>
+          </li>
+          <li class="footer-social-item">
+            <a class="youtube footer-social-link" href="https://www.youtube.com/user/htmlacademyru" target="_blank" rel="noreferrer noopener">
+              <span class="visually-hidden">Перейти в социальную сеть Youtube</span>
+            </a>
+          </li>
+        </ul>
+        <a class="footer-contact-phone" href="tel:+78128121212">
+          <span class="visually-hidden">Позвоните по номеру:</span>+7 (812) 812-12-12
+        </a>
+        <a class="htmlacademy-link" href="https://htmlacademy.ru/intensive/htmlcss" target="_blank" rel="noreferrer noopener">
+          <span class="visually-hidden">Перейти на сайт HTML Academy - разработчика сайта</span>
+        </a>
+      </footer>
+    </div>
+
+    <!-- Модальное окно "Поиск гостиницы в Седоне" -->
+    <!-- Класс close-modal закрывает модальное окно -->
+    <div class="modal-container">
+      <div class="modal">
+        <section class="modal-content" data-test="modal">
+          <h2 class="modal-title section-title">Поиск гостиницы в Седоне</h2>
+          <form class="search-form" action="https://echo.htmlacademy.ru/" method="post">
+            <label class="hotels-search-label" for="start-date">Дата заезда:</label>
+            <input class="hotels-search-input-date field-input" id="start-date" type="text" name="start date" value="27 апреля 2020" placeholder="Укажите дату" required>
+            <!-- Класс "invalid-message" отображает сообщение об ошибке -->
+            <span class="invalid-message error-message message">Мы не можем отправить вас в прошлое.</span>
+            <label class="hotels-search-label" for="exit-date">Дата выезда:</label>
+            <input class="hotels-search-input-date field-input" id="exit-date" type="text" name="exit date" value="1 сентября 2023" placeholder="Укажите дату" required>
+            <!-- Класс "valid-message" отображает сообщение об успешной валидации -->
+            <span class="valid-message message">На эти даты есть свободные номера. Пока есть.</span>
+            <label class="hotels-search-label-adults hotels-search-label" for="adults">Взрослые:</label>
+            <div class="adults-input">
+              <button class="decrease" type="button">
+                <span class="visually-hidden">Уменьшить количество на 1</span>
+              </button>
+              <input class="hotels-search-input-count field-input" id="adults" type="number" name="adults" value="2" min="1" placeholder="1" required>
+              <button class="increase" type="button">
+                <span class="visually-hidden">Увеличить количество на 1</span>
+              </button>
+            </div>
+            <div class="hotels-search-label-tooltip">
+              <label class="hotels-search-label-children hotels-search-label" for="children">Дети:</label>
+              <div class="tooltip">
+                <button class="tooltip-toggle" type="button" aria-labelledby="tooltip-label-children"></button>
+                <span class="tooltip-text" role="tooltip" id="tooltip-label-children">Укажите количество детей, которые будут с вами, возраст которых от 6 до 18 лет. Дети до 6 лет размещаются бесплатно.</span>
+              </div>
+            </div>
+            <div class="children-input">
+              <button class="decrease" type="button">
+                <span class="visually-hidden">Уменьшить количество на 1</span>
+              </button>
+              <input class="hotels-search-input-count field-input" id="children" type="number" name="children" value="2"  min="0" placeholder="0">
+              <button class="increase" type="button">
+                <span class="visually-hidden">Увеличить количество на 1</span>
+              </button>
+            </div>
+            <button class="hotels-search-button button-secondary button-big button" type="submit">Найти</button>
+          </form>
+        </section>
+        <button class="modal-close-button" type="button">
+          <span class="visually-hidden">Закрыть модальное окно</span>
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
